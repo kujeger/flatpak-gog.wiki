@@ -26,3 +26,4 @@ Some games need extra libraries, some are only 32bit, some are only 64bit. See a
 ## 32+64bit
 * [Towerfall: Ascension](https://www.gog.com/game/towerfall_ascension)
 * [Beneath a Steel Sky](https://www.gog.com/game/beneath_a_steel_sky) -- requires libcaca (possibly all scummvm games?)
+* [BIT.TRIP Runner](https://www.gog.com/game/bittrip_runner) -- requires libSDL-1.2
