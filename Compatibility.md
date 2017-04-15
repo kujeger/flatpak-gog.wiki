@@ -16,6 +16,7 @@ Some games need extra libraries, some are only 32bit, some are only 64bit. See a
 * [The Last Federation](https://www.gog.com/game/last_federation_the)
 * [Owlboy](https://www.gog.com/game/owlboy)
 * [Another World: 20th Anniversary Edition](https://www.gog.com/game/another_world_20th_anniversary_edition)
+* [DEFCON](https://www.gog.com/game/defcon)
 
 ## 64bit
 * [Defender's Quest](https://www.gog.com/game/defenders_quest)
