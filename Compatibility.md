@@ -11,6 +11,7 @@ The plan is to eventually use 64bit when possible and 32bit when necessary.
 * [Hotline Miami](https://www.gog.com/game/hotline_miami)
 * [Crimsonland](https://www.gog.com/game/crimsonland)
 * [Owlboy](https://www.gog.com/game/owlboy)
+* [Undertale](https://www.gog.com/game/undertale)
 
 64bit only games (and thus not working)
 * [Defender's Quest](https://www.gog.com/game/defenders_quest)
