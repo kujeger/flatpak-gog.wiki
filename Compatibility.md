@@ -8,7 +8,7 @@ Confirmed working games:
 * [The Last Federation](https://www.gog.com/game/last_federation_the)
 * [Hotline Miami](https://www.gog.com/game/hotline_miami)
 * [Crimsonland](https://www.gog.com/game/crimsonland)
-
+* [Owlboy](https://www.gog.com/game/owlboy)
 
 64bit only games (and thus not working)
 * [Defender's Quest](https://www.gog.com/game/defenders_quest)
