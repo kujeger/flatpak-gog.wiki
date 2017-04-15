@@ -18,6 +18,7 @@ Some games need extra libraries, some are only 32bit, some are only 64bit. See a
 * [Another World: 20th Anniversary Edition](https://www.gog.com/game/another_world_20th_anniversary_edition)
 * [DEFCON](https://www.gog.com/game/defcon)
 * [AI War: Fleet Command](https://www.gog.com/game/ai_war_fleet_command)
+* [FTL: Advanced Edition](https://www.gog.com/game/faster_than_light)
 
 ## 64bit
 * [Defender's Quest](https://www.gog.com/game/defenders_quest)
