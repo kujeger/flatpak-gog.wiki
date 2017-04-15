@@ -20,6 +20,6 @@ Some games need extra libraries, some are only 32bit, some are only 64bit.
 ## 64bit
 * [Defender's Quest](https://www.gog.com/game/defenders_quest)
 
-## Not Working
-# 32+64bit
+# Not Working
+## 32+64bit
 * [Towerfall: Ascension](https://www.gog.com/game/towerfall_ascension)
