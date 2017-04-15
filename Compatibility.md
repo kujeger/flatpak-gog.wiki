@@ -25,3 +25,4 @@ Some games need extra libraries, some are only 32bit, some are only 64bit. See a
 # Not Working
 ## 32+64bit
 * [Towerfall: Ascension](https://www.gog.com/game/towerfall_ascension)
+* [Beneath a Steel Sky](https://www.gog.com/game/beneath_a_steel_sky) -- requires libcaca (possibly all scummvm games?)
