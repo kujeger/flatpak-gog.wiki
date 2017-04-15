@@ -1,4 +1,4 @@
-Some games need extra libraries, some are only 32bit, some are only 64bit.
+Some games need extra libraries, some are only 32bit, some are only 64bit. See also the [json list](https://github.com/kujeger/flatpak-gog/blob/master/archlist.json) which should contain games and their arches.
 
 # Working
 
