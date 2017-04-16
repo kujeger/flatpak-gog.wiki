@@ -3,7 +3,6 @@ Some games need extra libraries, some are only 32bit, some are only 64bit. See a
 # Working
 
 ## 32bit
-
 * [Baldur's Gate: Enhanced Edition](https://www.gog.com/game/baldurs_gate_enhanced_edition)
 * [Baldur's Gate 2: Enhanced Edition](https://www.gog.com/game/baldurs_gate_2_enhanced_edition)
 * [Icewind Dale: Enhanced Edition](https://www.gog.com/game/icewind_dale_enhanced_edition)
@@ -27,6 +26,10 @@ Some games need extra libraries, some are only 32bit, some are only 64bit. See a
 * [Defender's Quest](https://www.gog.com/game/defenders_quest)
 
 # Not Working
+
+## 32bit
+* [PixelJunk Shooter](https://www.gog.com/game/pixeljunk_shooter) -- `symbol lookup error: /lib/libxcb-dri3.so.0: undefined symbol: xcb_get_reply_fds`
+
 ## 32+64bit
 * [Towerfall: Ascension](https://www.gog.com/game/towerfall_ascension)
 * [Beneath a Steel Sky](https://www.gog.com/game/beneath_a_steel_sky) -- requires libcaca (possibly all scummvm games?)
