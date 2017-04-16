@@ -11,6 +11,7 @@ Some games need extra libraries, some are only 32bit, some are only 64bit. See a
 * [Hotline Miami](https://www.gog.com/game/hotline_miami)
 * [Crimsonland](https://www.gog.com/game/crimsonland)
 * [Undertale](https://www.gog.com/game/undertale)
+* [Space Pirates and Zombies](https://www.gog.com/game/space_pirates_and_zombies)
 
 ## 32+64bit
 * [The Last Federation](https://www.gog.com/game/last_federation_the)
