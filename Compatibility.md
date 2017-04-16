@@ -13,6 +13,7 @@ Some games need extra libraries, some are only 32bit, some are only 64bit. See a
 * [Space Pirates and Zombies](https://www.gog.com/game/space_pirates_and_zombies)
 * [Costume Quest](https://www.gog.com/game/costume_quest) -- complains about s3tc, but works fine(?)
 * [Machinarium Collector's Edition](https://www.gog.com/game/machinarium_collectors_edition)
+* [Shadowrun: Dragonfall - Director's Cut](https://www.gog.com/game/shadowrun_dragonfall_directors_cut)
 
 ## 32+64bit
 * [The Last Federation](https://www.gog.com/game/last_federation_the)
