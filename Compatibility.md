@@ -1,5 +1,7 @@
 Some games need extra libraries, some are only 32bit, some are only 64bit. See also the [json list](https://github.com/kujeger/flatpak-gog/blob/master/archlist.json) which should contain games and their arches.
 
+As a small side-note s3tc will no longer be patent-encumbered in October, so it is likely to become a part of the flatpak runtimes soon after, which will fix at least some games.
+
 | Game | Works | Arch | Tester | Notes |
 | ---- | :---: | ---- | ------ | ----- |
 | [Baldur's Gate: Enhanced Edition](https://www.gog.com/game/baldurs_gate_enhanced_edition) | Yes | 32bit | @kujeger |
