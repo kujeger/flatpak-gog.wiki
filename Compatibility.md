@@ -26,3 +26,4 @@ As a small side-note s3tc will no longer be patent-encumbered in October, so it 
 | [Towerfall: Ascension](https://www.gog.com/game/towerfall_ascension) | No | 32+64bit | @kujeger | Wants to open game files in write-mode |
 | [Beneath a Steel Sky](https://www.gog.com/game/beneath_a_steel_sky) | No | 32+64bit | @kujeger | requires libcaca (possibly all scummvm games?) |
 | [BIT.TRIP Runner](https://www.gog.com/game/bittrip_runner) | No | 32+64bit | @kujeger | requires libSDL-1.2 |
+| [Darkest Dungeon](https://www.gog.com/game/darkest_dungeon) | Yes | 32+64bit | @kujeger |
