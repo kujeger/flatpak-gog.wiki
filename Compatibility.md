@@ -27,3 +27,4 @@ As a small side-note s3tc will no longer be patent-encumbered in October, so it 
 | [Beneath a Steel Sky](https://www.gog.com/game/beneath_a_steel_sky) | No | 32+64bit | @kujeger | requires libcaca (possibly all scummvm games?) |
 | [BIT.TRIP Runner](https://www.gog.com/game/bittrip_runner) | No | 32+64bit | @kujeger | requires libSDL-1.2 |
 | [Darkest Dungeon](https://www.gog.com/game/darkest_dungeon) | Yes | 32+64bit | @kujeger |
+| [Samorost 2](https://www.gog.com/game/samorost2) | No | | @kujeger | Attempts to open `sensible-browser` to run html-page with game's flash file
