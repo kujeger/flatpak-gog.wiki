@@ -23,6 +23,6 @@ As a small side-note s3tc will no longer be patent-encumbered in October, so it 
 | [FTL: Advanced Edition](https://www.gog.com/game/faster_than_light) | Yes | 32+64bit | @kujeger |
 | [Defender's Quest](https://www.gog.com/game/defenders_quest) | Yes | 64bit | @kujeger |
 | [PixelJunk Shooter](https://www.gog.com/game/pixeljunk_shooter) | No | 32bit | @kujeger | `symbol lookup error: /lib/libxcb-dri3.so.0: undefined symbol: xcb_get_reply_fds`, probably incompatible version |
-| [Towerfall: Ascension](https://www.gog.com/game/towerfall_ascension) | No | 32+64bit | @kujeger |
+| [Towerfall: Ascension](https://www.gog.com/game/towerfall_ascension) | No | 32+64bit | @kujeger | Wants to open game files in write-mode |
 | [Beneath a Steel Sky](https://www.gog.com/game/beneath_a_steel_sky) | No | 32+64bit | @kujeger | requires libcaca (possibly all scummvm games?) |
 | [BIT.TRIP Runner](https://www.gog.com/game/bittrip_runner) | No | 32+64bit | @kujeger | requires libSDL-1.2 |
