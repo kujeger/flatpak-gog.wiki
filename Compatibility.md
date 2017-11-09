@@ -1,7 +1,5 @@
 Some games need extra libraries, some are only 32bit, some are only 64bit. See also the [json list](https://github.com/kujeger/flatpak-gog/blob/master/archlist.json) which should contain games and their arches.
 
-As a small side-note s3tc will no longer be patent-encumbered in October, so it is likely to become a part of the flatpak runtimes soon after, which will fix at least some games.
-
 | Game | Works | Arch | Tester | Notes |
 | ---- | :---: | ---- | ------ | ----- |
 | [Baldur's Gate: Enhanced Edition](https://www.gog.com/game/baldurs_gate_enhanced_edition) | Yes | 32bit | @kujeger |
@@ -28,5 +26,5 @@ As a small side-note s3tc will no longer be patent-encumbered in October, so it 
 | [BIT.TRIP Runner](https://www.gog.com/game/bittrip_runner) | No | 32+64bit | @kujeger | requires libSDL-1.2 |
 | [Darkest Dungeon](https://www.gog.com/game/darkest_dungeon) | Yes | 32+64bit | @kujeger |
 | [Samorost 2](https://www.gog.com/game/samorost2) | No | | @kujeger | Attempts to open `sensible-browser` to run html-page with game's flash file
-| [Satellite Reign](https://www.gog.com/game/satellite_reign) | No | 32+64bit | @kujeger | Flashes black screen then crashes
+| [Satellite Reign](https://www.gog.com/game/satellite_reign) | Yes | 32+64bit | @kujeger | 
 | [Pillars of Eternity](https://www.gog.com/game/pillars_of_eternity_hero_edition) | Yes | 64bit | @kujeger |
