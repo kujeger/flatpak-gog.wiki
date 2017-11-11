@@ -29,3 +29,4 @@ Some games need extra libraries, some are only 32bit, some are only 64bit. See a
 | [Satellite Reign](https://www.gog.com/game/satellite_reign) | Yes | 32+64bit | @kujeger | 
 | [Pillars of Eternity](https://www.gog.com/game/pillars_of_eternity_hero_edition) | Yes | 64bit | @kujeger |
 | [Space Pirates and Zombies 2](https://www.gog.com/game/space_pirates_and_zombies_2) | Yes | 64bit | @kujeger |
+| [Braid](https://www.gog.com/game/braid) | Yes | 32bit | @kujeger |
