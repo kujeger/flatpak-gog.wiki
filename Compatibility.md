@@ -3,9 +3,9 @@ Some games need extra libraries, some are only 32bit, some are only 64bit. See a
 | Game | Works | Arch | Tester | Notes |
 | ---- | :---: | ---- | ------ | ----- |
 | [Baldur's Gate: Enhanced Edition](https://www.gog.com/game/baldurs_gate_enhanced_edition) | Yes | 32bit | @kujeger |
-| [Baldur's Gate 2: Enhanced Edition](https://www.gog.com/game/baldurs_gate_2_enhanced_edition) | Yes | 32bit | @kujeger |
-| [Icewind Dale: Enhanced Edition](https://www.gog.com/game/icewind_dale_enhanced_edition)  | Yes | 32bit | @kujeger |
-| [Planescape: Torment: Enhanced Edition](https://www.gog.com/game/planescape_torment_enhanced_edition) | Yes | 32bit | @kujeger |
+| [Baldur's Gate 2: Enhanced Edition](https://www.gog.com/game/baldurs_gate_2_enhanced_edition) | Yes | 32+64bit | @kujeger |
+| [Icewind Dale: Enhanced Edition](https://www.gog.com/game/icewind_dale_enhanced_edition)  | Yes | 32+64bit | @kujeger |
+| [Planescape: Torment: Enhanced Edition](https://www.gog.com/game/planescape_torment_enhanced_edition) | Yes | 32+64bit | @kujeger |
 | [Hotline Miami](https://www.gog.com/game/hotline_miami) | Yes | 32bit | @kujeger |
 | [Crimsonland](https://www.gog.com/game/crimsonland) | Yes | 32bit | @kujeger |
 | [Undertale](https://www.gog.com/game/undertale) | Yes | 32bit | @kujeger |
