@@ -31,3 +31,4 @@ Some games need extra libraries, some are only 32bit, some are only 64bit. See a
 | [Space Pirates and Zombies 2](https://www.gog.com/game/space_pirates_and_zombies_2) | Yes | 64bit | @kujeger |
 | [Braid](https://www.gog.com/game/braid) | Yes | 32bit | @kujeger |
 | [Bastion](https://www.gog.com/game/bastion) | Yes | 32+64bit | @kujeger |
+| [Cultist Simulator](https://www.gog.com/game/cultist_simulator) | Yes | 32+64bit | @kujeger |
