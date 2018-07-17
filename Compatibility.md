@@ -32,3 +32,4 @@ Some games need extra libraries, some are only 32bit, some are only 64bit. See a
 | [Braid](https://www.gog.com/game/braid) | Yes | 32bit | @kujeger |
 | [Bastion](https://www.gog.com/game/bastion) | Yes | 32+64bit | @kujeger |
 | [Cultist Simulator](https://www.gog.com/game/cultist_simulator) | Yes | 32+64bit | @kujeger |
+| [Warhammer 40,000: Gladius - Relics of War](https://www.gog.com/game/warhammer_40000_gladius_relics_of_war_pack) | Yes | 64bit | @kujeger |
